@@ -1,1 +1,0 @@
-wood_taken = false;
