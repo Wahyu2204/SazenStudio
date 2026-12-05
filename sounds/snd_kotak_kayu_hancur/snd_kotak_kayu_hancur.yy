@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_kotak_kayu_hancur",
+  "audioGroupId":{
+    "name":"audiogroup_sfx",
+    "path":"audiogroups/audiogroup_sfx",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":8.04,
+  "exportDir":"",
+  "name":"snd_kotak_kayu_hancur",
+  "parent":{
+    "name":"Echoes Of The Ticking Mind",
+    "path":"Echoes Of The Ticking Mind.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_kotak_kayu_hancur.mp3",
+  "volume":0.48,
+}

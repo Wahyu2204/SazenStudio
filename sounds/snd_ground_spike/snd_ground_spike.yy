@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_ground_spike",
+  "audioGroupId":{
+    "name":"audiogroup_sfx",
+    "path":"audiogroups/audiogroup_sfx",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.112018,
+  "exportDir":"",
+  "name":"snd_ground_spike",
+  "parent":{
+    "name":"Echoes Of The Ticking Mind",
+    "path":"Echoes Of The Ticking Mind.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_ground_spike.mp3",
+  "volume":1.0,
+}

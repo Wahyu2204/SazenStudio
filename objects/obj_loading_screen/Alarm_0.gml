@@ -1,0 +1,1 @@
+room_goto(Main_Menu); // ganti dengan nama room main menu kamu

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_game_arc_2",
+  "audioGroupId":{
+    "name":"audiogroup_music",
+    "path":"audiogroups/audiogroup_music",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":14.915918,
+  "exportDir":"",
+  "name":"snd_game_arc_2",
+  "parent":{
+    "name":"Echoes Of The Ticking Mind",
+    "path":"Echoes Of The Ticking Mind.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_game_arc_2.mp3",
+  "volume":1.0,
+}

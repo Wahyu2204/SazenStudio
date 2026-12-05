@@ -1,0 +1,9 @@
+target_room = ARC_2_Puzzle_2;
+needs_linggis = true;
+seal_sprite = spr_pintu_tersegel;   // tampilan sebelum dibuka
+open_sprite = spr_pintu_normal;     // tampilan setelah segel lepas
+door_scale = 1;
+x = 2185; 
+y = 560;
+ind_ox = 0;      // tepat di tengah pintu
+ind_oy = -260;   // lebih ke atas

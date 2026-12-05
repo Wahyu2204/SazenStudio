@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_segel_kayu_lepas",
+  "audioGroupId":{
+    "name":"audiogroup_sfx",
+    "path":"audiogroups/audiogroup_sfx",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.0320182,
+  "exportDir":"",
+  "name":"snd_segel_kayu_lepas",
+  "parent":{
+    "name":"Echoes Of The Ticking Mind",
+    "path":"Echoes Of The Ticking Mind.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_segel_kayu_lepas.mp3",
+  "volume":1.0,
+}

@@ -1,0 +1,1 @@
+draw_sprite_stretched(loading_screen, 0, 0, 0, display_get_gui_width(), display_get_gui_height());

@@ -1,0 +1,1 @@
+trigger_range = 100;   // jarak sentuh (px)
