@@ -174,4 +174,11 @@ function game_reset_all() {
     global.target_y                  = 0;
     global.arc_saved_for             = noone;
     global.arc_snapshot              = undefined;
+	
+	global.gate4_open = false;
+	global.gate4_progress = 0;
+	global.tp_timer = 0;
+	global.tp_stop = false;
+	global.gate4_slot = -1;
+	global.ash4_spawn_stop = false;
 }

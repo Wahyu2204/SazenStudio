@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_buka_kulkas",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Sounds",
+    "path":"folders/ARC_2/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

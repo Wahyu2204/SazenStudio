@@ -9,8 +9,8 @@
   "name":"obj_kulkas",
   "overriddenProperties":[],
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Objects",
+    "path":"folders/ARC_2/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -19,8 +19,8 @@
   ],
   "name":"Load_Menu",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Rooms",
+    "path":"folders/Main_Menu/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

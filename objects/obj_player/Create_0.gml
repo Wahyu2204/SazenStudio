@@ -151,8 +151,31 @@ if (!variable_global_exists("dialog_arc4_start_done"))
 if (!variable_global_exists("gate4_open"))
     global.gate4_open = false;
 
+if (!variable_global_exists("gate4_progress")) global.gate4_progress = 0;
+
 if (!variable_global_exists("dialog_gate_4_done"))
     global.dialog_gate_4_done = false;
+	
+if (!variable_global_exists("cutscene_arc4_ash_done")) global.cutscene_arc4_ash_done = false;
+
+if (!variable_global_exists("arc4_return_x")) global.arc4_return_x = 0;
+if (!variable_global_exists("arc4_return_y")) global.arc4_return_y = 0;
+if (!variable_global_exists("arc4_cs_return")) global.arc4_cs_return = false;
+
+if (!variable_global_exists("dialog_baskara_terkejut_4_done")) global.dialog_baskara_terkejut_4_done = false;
+
+if (!variable_global_exists("tp_timer")) global.tp_timer = 0;
+if (!variable_global_exists("tp_stop"))  global.tp_stop = false;
+if (!variable_global_exists("gate4_slot")) global.gate4_slot = -1;
+if (!variable_global_exists("ash4_spawn_stop")) global.ash4_spawn_stop = false;
+
+if (!variable_global_exists("ash4_run_seen")) global.ash4_run_seen = false;
+
+// ARC 3
+if (!variable_global_exists("dialog_arc3_start_done")) global.dialog_arc3_start_done = false;
+if (!variable_global_exists("dialog_gate_3_done")) global.dialog_gate_3_done = false;
+if (!variable_global_exists("dialog_jam_3_done")) global.dialog_jam_3_done = false;
+if (!variable_global_exists("gear_count")) global.gear_count = 0;
 
 // HAPUS setelah tes
 //global.block_kubus = true;      
@@ -161,7 +184,7 @@ if (!variable_global_exists("dialog_gate_4_done"))
 
 // HAPUS setelah tes, hanya untuk mulai langsung dari ARC_2
  global.has_wood_weapon = true; 
- global.has_linggis = true;
+ //global.has_linggis = true;
 
 // =====================================
 // VARIABEL LOKAL PLAYER
@@ -315,6 +338,12 @@ if (global.ash_cs_return) {
     x = global.ash_cs_x;
     y = global.ash_cs_y;
     global.ash_cs_return = false;
+}
+
+if (global.arc4_cs_return && room == ARC_4) {
+    x = global.arc4_return_x;
+    y = global.arc4_return_y;
+    global.arc4_cs_return = false;
 }
 
 // Setelah mati lalu respawn, buka kunci gameplay

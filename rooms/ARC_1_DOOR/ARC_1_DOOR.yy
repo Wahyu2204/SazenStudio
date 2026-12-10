@@ -19,8 +19,8 @@
   ],
   "name":"ARC_1_DOOR",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Rooms",
+    "path":"folders/ARC_1/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

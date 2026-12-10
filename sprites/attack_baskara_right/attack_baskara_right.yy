@@ -29,8 +29,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Attack",
+    "path":"folders/Baskara/Sprites/Attack.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

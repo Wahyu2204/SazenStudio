@@ -39,8 +39,8 @@
   ],
   "name":"ARC_2",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Rooms",
+    "path":"folders/ARC_2/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

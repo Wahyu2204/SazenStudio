@@ -17,8 +17,8 @@
   ],
   "name":"Startup",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Room",
+    "path":"folders/Startup/Room.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

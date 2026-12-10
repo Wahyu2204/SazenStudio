@@ -15,16 +15,20 @@ if (already_triggered) {
             char_index = 0;
 
             if (dialog_index >= array_length(dialog_list)) {
-                global.dialog_gate_4_done = true;
-                global.game_paused = false;
+			    global.dialog_gate_4_done = true;
+			    global.game_paused = false;
 
-                if (instance_exists(obj_player)) {
-                    obj_player.is_attacking = false;
-                    obj_player.input_lock = 10;
-                }
+			    if (instance_exists(obj_player)) {
+			        obj_player.is_attacking = false;
+			        obj_player.input_lock = 10;
+					global.arc4_return_x = obj_player.x;
+				    global.arc4_return_y = obj_player.y;
+				    global.arc4_cs_return = true;
+			    }
 
-                instance_destroy();
-            }
+			    room_goto(ARC_4_Cutscene_The_Ash_Muncul);
+			    instance_destroy();
+			}
         }
     }
 }

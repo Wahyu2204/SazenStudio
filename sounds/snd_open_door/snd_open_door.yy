@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_open_door",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Sounds",
+    "path":"folders/ARC_1/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

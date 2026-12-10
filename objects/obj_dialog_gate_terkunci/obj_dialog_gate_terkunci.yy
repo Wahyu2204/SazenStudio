@@ -10,8 +10,8 @@
   "name":"obj_dialog_gate_terkunci",
   "overriddenProperties":[],
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Objects",
+    "path":"folders/ARC_1/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

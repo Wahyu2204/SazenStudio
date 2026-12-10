@@ -11,8 +11,8 @@
   "name":"obj_the_ash",
   "overriddenProperties":[],
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Objects",
+    "path":"folders/The_Ash/Sprites/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

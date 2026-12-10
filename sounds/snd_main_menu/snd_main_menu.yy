@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_main_menu",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Sounds",
+    "path":"folders/Main_Menu/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

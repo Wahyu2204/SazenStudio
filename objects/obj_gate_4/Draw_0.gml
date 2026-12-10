@@ -1,7 +1,11 @@
 // Sprite teralis tertutup / terbuka
 var _spr = gate_open ? teralis_terbuka_4 : teralis_tertutup_4;
-draw_sprite_ext(_spr, 0, x + gate_offset_x, y + gate_offset_y,
-                gate_scale_x, gate_scale_y, 0, c_white, 1);
+var _ox = gate_open ? open_offset_x : gate_offset_x;
+var _oy = gate_open ? open_offset_y : gate_offset_y;
+var _sx = gate_open ? open_scale_x  : gate_scale_x;
+var _sy = gate_open ? open_scale_y  : gate_scale_y;
+
+draw_sprite_ext(_spr, 0, x + _ox + shake_x, y + _oy, _sx, _sy, 0, c_white, 1);
 
 // Indikator interaksi
 if (instance_exists(obj_player) && !global.game_paused) {
@@ -14,8 +18,8 @@ if (instance_exists(obj_player) && !global.game_paused) {
         var _iy = y + gate_offset_y + ind_oy;
 
         var _txt = "[E] Periksa Teralis";
-        if (gate_open) _txt = "[E] Masuk";
-        else if (global.has_linggis) _txt = "[E] Bobol Teralis";
+		if (gate_open) _txt = "[E] Masuk";
+		else if (global.dialog_baskara_terkejut_4_done && global.has_linggis) _txt = "[TAHAN E] Bobol Teralis";
 
         draw_set_font(font_interaksi);
         draw_set_color(c_white);

@@ -17,8 +17,8 @@
   ],
   "name":"ARC_3_Cutscene",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Rooms",
+    "path":"folders/ARC_3/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

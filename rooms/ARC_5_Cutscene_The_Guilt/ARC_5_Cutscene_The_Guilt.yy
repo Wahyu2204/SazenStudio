@@ -17,8 +17,8 @@
   ],
   "name":"ARC_5_Cutscene_The_Guilt",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Rooms",
+    "path":"folders/ARC_5/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

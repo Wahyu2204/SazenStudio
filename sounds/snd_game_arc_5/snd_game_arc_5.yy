@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_game_arc_5",
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Sounds",
+    "path":"folders/ARC_5/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

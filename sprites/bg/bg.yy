@@ -44,8 +44,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Sprites",
+    "path":"folders/ARC_1/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

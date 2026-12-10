@@ -34,7 +34,7 @@ hp_ash = max_hp_ash;
 damage_to_player = ash_get_damage(ash_type);
 
 attack_margin = 10;
-walk_speed = 1.5;
+walk_speed = (ash_type == "run") ? 4.5 : 1.5;
 sudah_terlihat = false;
 
 if (!variable_instance_exists(id, "facing_direction")) facing_direction = "left";
@@ -44,8 +44,8 @@ hurt_timer = 0;
 is_dead = false;
 
 // Skala dan posisi kaki Ash walk (kode kamu yang sekarang, tidak berubah)
-if (ash_type == "walk" && instance_exists(obj_player)) {
-    var _spr = walk_the_ash_left;
+if ((ash_type == "walk" || arc == 4) && instance_exists(obj_player)) {
+    var _spr = ash_sprite(arc, ash_type, true);
     var _ash_h = sprite_get_bbox_bottom(_spr) - sprite_get_bbox_top(_spr);
 
     // Acuan tetap: bbox idle Baskara dikali skala Baskara saat ini

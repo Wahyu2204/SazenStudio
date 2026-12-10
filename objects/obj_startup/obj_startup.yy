@@ -10,8 +10,8 @@
   "name":"obj_startup",
   "overriddenProperties":[],
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Objects",
+    "path":"folders/Startup/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -32,7 +32,7 @@ is_attacking = false;
 // 4. MULAI CUTSCENE NAIK TANGGA
 // =====================================
 
-if (room == ARC_1_Tangga || room == ARC_2_Tangga) {
+if (room == ARC_1_Tangga || room == ARC_2_Tangga || room == ARC_4_Tangga) {
 
 	global.hit_count = 0;
     
@@ -74,6 +74,7 @@ if (cp != undefined && room == cp.target_room) {
 
 if (room == ARC_1) save_arc_progress(1);
 if (room == ARC_2) save_arc_progress(2);
+if (room == ARC_2) save_arc_progress(4);
 if (room == ARC_5) save_arc_progress(5);
 // Simpan posisi awal asli Arc 5 (hanya sekali, saat pertama masuk)
 if (room == ARC_5 && !variable_global_exists("arc5_spawn_x")) {

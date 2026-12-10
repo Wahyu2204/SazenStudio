@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Gallery",
+    "path":"folders/The_Ash/Gallery.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -30,8 +30,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Walk",
+    "path":"folders/Baskara/Sprites/Walk.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

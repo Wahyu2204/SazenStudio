@@ -66,6 +66,9 @@ if (is_dead) {
 	    else if (room == ARC_2_Tangga) {
 	        room_goto(ARC_3_Cutscene);   // ganti ke ARC_3_Cutscene kalau room-nya sudah dibuat
 	    }
+			else if (room == ARC_4_Tangga) {
+	        room_goto(Coming_Soon);   // GANTI dengan nama room cutscene Akibat
+	    }
 	}
 }
 	
@@ -275,10 +278,12 @@ else {
         // 1. INPUT SERANG
         // =====================================
 
-        var attack_input = mouse_check_button_pressed(mb_left)
+        var _qte_busy = instance_exists(obj_gate_4) && obj_gate_4.qte_lock;
+
+		var attack_input = mouse_check_button_pressed(mb_left)
 		    || keyboard_check_pressed(global.control_keys[4]);
 
-        if (attack_input && !is_attacking && global.weapon_current > 0 && input_lock <= 0) {
+		if (attack_input && !is_attacking && global.weapon_current > 0 && input_lock <= 0 && !_qte_busy) {
 
 		    is_attacking = true;
 
@@ -337,6 +342,24 @@ else {
             // =====================================
             // 3. INPUT PERGERAKAN
             // =====================================
+			
+			// Membobol teralis: diam di tempat memakai sprite bobol
+			var _gate = instance_exists(obj_gate_4) ? instance_nearest(x, y, obj_gate_4) : noone;
+			if (_gate != noone && (_gate.qte_lock || _gate.is_breaking)) {
+			    facing_direction = (_gate.x < x) ? "left" : "right";
+			    var _fl = (facing_direction == "left");
+
+			    if (_gate.qte_lock) {
+			        sprite_index = weapon_sprite(global.weapon_current, "idle", _fl);   // QTE: idle
+			        image_speed = 0.5;
+			    } else {
+			        sprite_index = _fl ? bobol_teralis_baskara_left : bobol_teralis_baskara_right;
+			        image_speed = 1;
+			    }
+
+			    if (audio_is_playing(walk_sfx_id)) { audio_stop_sound(walk_sfx_id); walk_sfx_id = noone; }
+			    exit;
+			}
 
             var move_left = keyboard_check(ord("A")) || keyboard_check(vk_left);
 			var move_right = keyboard_check(ord("D")) || keyboard_check(vk_right);

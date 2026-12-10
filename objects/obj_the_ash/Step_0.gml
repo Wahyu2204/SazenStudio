@@ -3,7 +3,7 @@ if (!global.game_paused) {
 
     // --- 1. JIKA SUDAH MATI ---
     if (is_dead) {
-        sprite_index = (facing_direction == "left") ? death_the_ash_left : death_the_ash_right;
+        sprite_index = ash_sprite(arc, "death", facing_direction == "left");
         image_speed = 1;
 
         if (image_index >= image_number - 1) {
@@ -14,7 +14,7 @@ if (!global.game_paused) {
     }
 
     // --- DIALOG ASH WALK: saat Ash walk pertama terlihat di layar ---
-    if (ash_type == "walk" && !sudah_terlihat) {
+    if (ash_type == "walk" && arc == 2 && !sudah_terlihat) {
 	    var _cam = view_camera[0];
 	    var _cx = camera_get_view_x(_cam);
 	    var _cw = camera_get_view_width(_cam);
@@ -26,6 +26,17 @@ if (!global.game_paused) {
 	        if (!global.dialog_ash_walk_2_done && !instance_exists(obj_dialog_ash_walk_2)) {
 	            instance_create_depth(0, 0, -300, obj_dialog_ash_walk_2);
 	        }
+	    }
+	}
+	
+	// Ash run pertama terlihat: memicu dialog Baskara terkejut
+	if (arc == 4 && ash_type == "run" && !sudah_terlihat) {
+	    var _cam4 = view_camera[0];
+	    var _cx4 = camera_get_view_x(_cam4);
+	    var _cw4 = camera_get_view_width(_cam4);
+	    if (bbox_right > _cx4 && bbox_left < _cx4 + _cw4) {
+	        sudah_terlihat = true;
+	        global.ash4_run_seen = true;
 	    }
 	}
 
@@ -44,7 +55,7 @@ if (!global.game_paused) {
 
     // --- 2. LOGIKA HURT ---
     if (is_hurt) {
-        sprite_index = (facing_direction == "left") ? hurt_the_ash_left : hurt_the_ash_right;
+        sprite_index = ash_sprite(arc, "hurt", facing_direction == "left");
 
         image_speed = 1;
         hurt_timer -= 1;
@@ -58,7 +69,7 @@ if (!global.game_paused) {
     // --- 3. IDLE ATAU WALK ---
     else {
 
-        if (ash_type == "walk" && instance_exists(obj_player)) {
+        if ((ash_type == "walk" || ash_type == "run") && instance_exists(obj_player)) {
 
             // Hadap dan jalan ke arah Baskara
             var _dir = sign(obj_player.x - x);
@@ -69,12 +80,12 @@ if (!global.game_paused) {
                 x += _dir * walk_speed;
             }
 
-            sprite_index = (facing_direction == "left") ? walk_the_ash_left : walk_the_ash_right;
+            sprite_index = ash_sprite(arc, ash_type, facing_direction == "left");
             image_speed = 1;
         }
         else {
             // Idle: diam di tempat
-            sprite_index = (facing_direction == "left") ? idle_the_ash_left : idle_the_ash_right;
+            sprite_index = ash_sprite(arc, "idle", facing_direction == "left");
             image_speed = 0.5;
         }
     }

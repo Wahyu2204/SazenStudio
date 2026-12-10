@@ -22,12 +22,12 @@ var key_skip =
 if (cutscene_timer >= skip_delay && key_skip) {
 
     video_close();
-    room_goto(Coming_Soon);
+    room_goto(ARC_3);
 
 } 
 // Jika video selesai secara normal
 else if (status == video_status_closed) {
 
     video_close();
-    room_goto(Coming_Soon);
+    room_goto(ARC_3);
 }

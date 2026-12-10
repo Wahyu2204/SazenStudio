@@ -1,0 +1,1 @@
+interaction_range = 200;   // jarak horizontal Baskara ke jam (px), stel sesuai lebar jam

@@ -10,8 +10,8 @@
   "name":"obj_coming_soon",
   "overriddenProperties":[],
   "parent":{
-    "name":"Echoes Of The Ticking Mind",
-    "path":"Echoes Of The Ticking Mind.yyp",
+    "name":"Objects",
+    "path":"folders/Main_Menu/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
