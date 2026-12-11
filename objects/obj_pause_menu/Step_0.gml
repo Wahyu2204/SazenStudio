@@ -1,5 +1,5 @@
 // Selama settings terbuka, pause menu diam
-if (instance_exists(obj_setting_menu)) {
+if (instance_exists(obj_menu_settings)) {
     hover_button = -1;
     exit;
 }
@@ -39,7 +39,7 @@ if (mouse_check_button_pressed(mb_left)) {
             break;
 
         case 2:   // SETTING
-            instance_create_depth(0, 0, -1500, obj_setting_menu, { overlay: true });
+            instance_create_depth(0, 0, -1500, obj_menu_settings, { overlay: true });
             break;
 
         case 3:   // EXIT
