@@ -11,11 +11,27 @@ if (!variable_instance_exists(id, "overlay"))
 }
 
 // ========================================
+// SETTINGS PARENT OWNERSHIP
+// ========================================
+
+if (!variable_instance_exists(id, "settings_owner"))
+{
+    settings_owner = noone;
+}
+
+settings_room = room;
+
+// ========================================
 // GUI CONFIGURATION
 // ========================================
 
-gui_width = display_get_gui_width();
-gui_height = display_get_gui_height();
+gui_width = 1920;
+gui_height = 1080;
+
+display_set_gui_size(
+    gui_width,
+    gui_height
+);
 
 // ========================================
 // POPUP ANIMATION

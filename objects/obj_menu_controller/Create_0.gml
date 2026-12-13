@@ -85,3 +85,6 @@ start_transition = function(_room)
     transition_alpha = 0;
     transition_active = true;
 };
+
+// SETTINGS INPUT PROTECTION
+skip_input = 0;

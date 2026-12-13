@@ -34,16 +34,14 @@ if (is_dead) {
 
             death_black_timer++;
 
-            if (death_black_timer >= death_black_hold) {
 
-                var target = arc_restore_checkpoint();
+			if (death_black_timer >= death_black_hold) {
 
-                if (target != noone) {
-                    room_goto(target);
-                } else {
-                    room_restart();
-                }
-            }
+			    arc_restart_to_gameplay(true);
+
+			    exit;
+			}
+
         }
     }
 }
@@ -446,16 +444,33 @@ else {
         }
     }
 
-    // =====================================
-    // 4. MENU PAUSE
-    // =====================================
 
-    if (keyboard_check_pressed(vk_escape)) {
+	// =====================================
+	// 4. MENU PAUSE
+	// =====================================
 
-        if (!instance_exists(obj_pause_menu)) {
-            instance_create_layer(0, 0, layer, obj_pause_menu);
-        }
-    }
+	if (keyboard_check_pressed(vk_escape)) {
+
+	    var _can_pause =
+	        !global.pause_menu_active
+	        && !global.game_paused
+	        && !global.item_popup_active
+	        && !global.shake_lock
+	        && !is_dead
+	        && !instance_exists(obj_pause_menu);
+
+	    if (_can_pause) {
+
+	        instance_create_layer(
+	            0,
+	            0,
+	            layer,
+	            obj_pause_menu
+	        );
+
+	        exit;
+	    }
+	}
 	
 	
 }

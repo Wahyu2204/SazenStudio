@@ -37,6 +37,20 @@ if (instance_exists(obj_menu_exit)
 }
 
 // ========================================
+// POPUP RETURN INPUT PROTECTION
+// ========================================
+
+if (skip_input > 0)
+{
+    skip_input--;
+
+    mouse_last_x = device_mouse_x_to_gui(0);
+    mouse_last_y = device_mouse_y_to_gui(0);
+
+    exit;
+}
+
+// ========================================
 // MOUSE INPUT
 // ========================================
 
@@ -191,19 +205,20 @@ if (_confirm)
 
             break;
 
-        // SETTINGS POPUP
+		// SETTINGS POPUP
 
-        case 3:
+		case 3:
 
-            instance_create_depth(
-                0, 0, -1000,
-                obj_menu_settings,
-                {
-                    overlay: true
-                }
-            );
+		    instance_create_depth(
+		        0, 0, -1000,
+		        obj_menu_settings,
+		        {
+		            overlay: true,
+		            settings_owner: id
+		        }
+		    );
 
-            break;
+		    break;
 
         // CREDITS
 

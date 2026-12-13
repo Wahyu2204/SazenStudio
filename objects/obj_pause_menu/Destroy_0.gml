@@ -1,2 +1,2 @@
-// Aktifkan kembali semua objek yang tadi di-pause
-instance_activate_all();
+// PAUSE MENU - DESTROY EVENT
+pause_release();
