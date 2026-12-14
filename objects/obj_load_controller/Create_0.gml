@@ -28,9 +28,6 @@ arc_names = [
 unlocked = array_create(arc_count, false);
 available = array_create(arc_count, true);
 
-// ARC 6 belum diimplementasikan
-available[5] = false;
-
 for (var i = 0; i < arc_count; i++)
 {
     if (available[i])

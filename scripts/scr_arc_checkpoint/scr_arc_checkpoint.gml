@@ -689,6 +689,33 @@ function arc_restore_checkpoint(_skip = true)
 
 function arc_restart_to_gameplay(_skip = false)
 {
+
+    // ====================================
+    // ARC 6 NARRATIVE RESTART
+    // ====================================
+
+    if (room == ARC_6) {
+
+        global.dialogue_active = false;
+        global.game_paused = false;
+        global.pause_menu_active = false;
+        global.item_popup_active = false;
+        global.shake_lock = false;
+
+        global.arc_saved_for = noone;
+        global.arc_snapshot = undefined;
+
+        global.target_x = 0;
+        global.target_y = 0;
+        global.skip_cutscene = false;
+
+        audio_stop_all();
+
+        room_restart();
+
+        return true;
+    }
+
     // ====================================
     // 1. RESTORE CHECKPOINT
     // ====================================
@@ -787,6 +814,7 @@ function game_reset_all()
     // GENERAL DIALOGUE
     // ====================================
 
+	global.dialogue_active = false;
     global.dialog_intro_done = false;
     global.dialog_nada_done = false;
     global.dialog_ash_done = false;

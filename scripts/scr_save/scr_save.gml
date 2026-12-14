@@ -14,6 +14,14 @@ function save_arc_progress(_arc)
 
     ini_write_real("progress", _key, 1);
 
+	// ARC 6 - Narrative chapter only
+
+if (_arc == 6)
+{
+    ini_close();
+    return;
+}
+
     // Save initial inventory only once
 
     if (!ini_key_exists(_section, "saved"))
@@ -149,6 +157,7 @@ function load_arc_inventory(_arc)
 }
 
 
+
 // ========================================
 // LOAD CHAPTER
 // ========================================
@@ -157,7 +166,7 @@ function load_arc(_arc)
 {
     // Validate chapter availability
 
-    if (_arc < 1 || _arc > 5)
+    if (_arc < 1 || _arc > 6)
     {
         return false;
     }
@@ -192,6 +201,10 @@ function load_arc(_arc)
         case 5:
             _target_room = ARC_5;
             break;
+
+        case 6:
+            _target_room = ARC_6;
+            break;
     }
 
     if (_target_room == noone)
@@ -203,9 +216,12 @@ function load_arc(_arc)
 
     game_reset_all();
 
-    // Restore chapter inventory
+// Restore inventory for combat chapters only
 
+if (_arc >= 1 && _arc <= 5)
+{
     load_arc_inventory(_arc);
+}
 
     // Stop previous audio
 
@@ -216,4 +232,64 @@ function load_arc(_arc)
     room_goto(_target_room);
 
     return true;
+}
+
+
+
+// ========================================
+// SAVE TRUE ENDING COMPLETION
+// ========================================
+
+function save_true_ending()
+{
+    ini_open("save.ini");
+
+    // Permanent Completion Status
+
+    ini_write_real(
+        "completion",
+        "true_ending",
+        1
+    );
+
+    // Unlock ARC 6 Memory Artwork
+
+    ini_write_real(
+        "MemoryArtwork",
+        "arc6",
+        1
+    );
+
+    ini_close();
+
+    show_debug_message(
+        "[SAVE] True Ending Completed."
+    );
+
+    return true;
+}
+
+
+// ========================================
+// CHECK TRUE ENDING COMPLETION
+// ========================================
+
+function is_true_ending_completed()
+{
+    if (!file_exists("save.ini"))
+    {
+        return false;
+    }
+
+    ini_open("save.ini");
+
+    var _completed = ini_read_real(
+        "completion",
+        "true_ending",
+        0
+    );
+
+    ini_close();
+
+    return (_completed == 1);
 }
