@@ -1,0 +1,10 @@
+pz_init();
+depth = -200;
+gui_alpha = 0;
+closing = false;
+click_delay = 3;
+drag = -1;
+drag_dx = 0; drag_dy = 0;
+close_timer = -1;
+msg = ""; msg_timer = 0;
+solved_count = array_create(4, 0);

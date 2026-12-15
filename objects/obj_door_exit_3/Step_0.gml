@@ -1,7 +1,7 @@
 var _mx = mouse_x;
 var _my = mouse_y;
 
-if (mouse_check_button_pressed(mb_left)) {
+if (mouse_check_button_pressed(mb_left) && !global.game_paused) {
 
     // Pastikan tidak ada UI yang sedang terbuka
     if (!instance_exists(obj_puzzle_ui)

@@ -177,15 +177,6 @@ if (!variable_global_exists("dialog_gate_3_done")) global.dialog_gate_3_done = f
 if (!variable_global_exists("dialog_jam_3_done")) global.dialog_jam_3_done = false;
 if (!variable_global_exists("gear_count")) global.gear_count = 0;
 
-// HAPUS setelah tes
-//global.block_kubus = true;      
-// global.block_lingkaran = true;
-// global.block_segitiga = true;
-
-// HAPUS setelah tes, hanya untuk mulai langsung dari ARC_2
- global.has_wood_weapon = true; 
- //global.has_linggis = true;
-
 // =====================================
 // VARIABEL LOKAL PLAYER
 // =====================================

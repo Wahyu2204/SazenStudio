@@ -1,1 +1,0 @@
-target_room = Gallery_Menu;

@@ -17,3 +17,5 @@ door_top_offset = 260;   // jarak dari titik tengah pintu ke tulisan, naikkan un
 
 ind_ox = 25;     // geser tulisan kiri/kanan dari titik x pintu
 ind_oy = -200;   // geser tulisan atas/bawah dari titik y pintu
+
+needs_kunci2 = false;

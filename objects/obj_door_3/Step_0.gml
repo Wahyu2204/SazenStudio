@@ -14,7 +14,7 @@ if (
 
         // Hitung kedua syarat di awal, supaya selalu terdefinisi
         var _sealed = needs_linggis && !global.puzzle2_unsealed;
-        var _locked = needs_kunci && !global.has_kunci_puzzle3;
+        var _locked = needs_kunci && !global.has_kunci_puzzle3 && !DEV_MODE;
 
         if (_locked) {
             msg = "Pintu ini terkunci. Aku butuh kunci.";
@@ -41,8 +41,8 @@ if (
             global.return_y = obj_player.y;
             global.target_x = target_x;
             global.target_y = target_y;
-
-            room_goto(target_room);
+			
+			room_goto(target_room);
         }
     }
 }

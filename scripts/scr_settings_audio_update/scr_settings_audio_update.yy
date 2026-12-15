@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_settings_audio_update",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_settings_audio_update",
+  "parent":{
+    "name":"Script",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

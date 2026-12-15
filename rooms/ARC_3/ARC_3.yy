@@ -12,6 +12,7 @@
     {"name":"inst_DA280C9","path":"rooms/ARC_3/ARC_3.yy",},
     {"name":"inst_7DA49DED","path":"rooms/ARC_3/ARC_3.yy",},
     {"name":"inst_68B45E2","path":"rooms/ARC_3/ARC_3.yy",},
+    {"name":"inst_4C67AAE4","path":"rooms/ARC_3/ARC_3.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -22,6 +23,7 @@
         {"$GMRInstance":"v4","%Name":"inst_753C6499","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_753C6499","objectId":{"name":"obj_dialog_gate_terkunci_3","path":"objects/obj_dialog_gate_terkunci_3/obj_dialog_gate_terkunci_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":9.0,"scaleY":9.0,"x":4480.0,"y":640.0,},
         {"$GMRInstance":"v4","%Name":"inst_DA280C9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_DA280C9","objectId":{"name":"obj_gate_3","path":"objects/obj_gate_3/obj_gate_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":11.0,"scaleY":11.0,"x":4512.0,"y":608.0,},
         {"$GMRInstance":"v4","%Name":"inst_68B45E2","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_68B45E2","objectId":{"name":"obj_door_3","path":"objects/obj_door_3/obj_door_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":9.0,"scaleY":9.0,"x":1344.0,"y":640.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4C67AAE4","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4C67AAE4","objectId":{"name":"obj_door_3","path":"objects/obj_door_3/obj_door_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":9.0,"scaleY":9.0,"x":2112.0,"y":640.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":0.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_bg_arc_3","path":"sprites/spr_bg_arc_3/spr_bg_arc_3.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

@@ -1,17 +1,25 @@
 {
   "$GMRoom":"v1",
   "%Name":"ARC_3_Puzzle_1",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/ARC_3_Puzzle_1/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_407D6516","path":"rooms/ARC_3_Puzzle_1/ARC_3_Puzzle_1.yy",},
+    {"name":"inst_79C52147","path":"rooms/ARC_3_Puzzle_1/ARC_3_Puzzle_1.yy",},
+    {"name":"inst_62B33463","path":"rooms/ARC_3_Puzzle_1/ARC_3_Puzzle_1.yy",},
+    {"name":"inst_7F242B63","path":"rooms/ARC_3_Puzzle_1/ARC_3_Puzzle_1.yy",},
+    {"name":"inst_610B304A","path":"rooms/ARC_3_Puzzle_1/ARC_3_Puzzle_1.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_407D6516","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_407D6516","objectId":{"name":"obj_door_exit_3","path":"objects/obj_door_exit_3/obj_door_exit_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":17.0,"scaleY":35.0,"x":192.0,"y":224.0,},
+        {"$GMRInstance":"v4","%Name":"inst_62B33463","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_62B33463","objectId":{"name":"obj_lampu_utama_3","path":"objects/obj_lampu_utama_3/obj_lampu_utama_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":928.0,"y":96.0,},
+        {"$GMRInstance":"v4","%Name":"inst_79C52147","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_79C52147","objectId":{"name":"obj_dialog_flashback_3","path":"objects/obj_dialog_flashback_3/obj_dialog_flashback_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":576.0,"y":32.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7F242B63","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7F242B63","objectId":{"name":"obj_meja_kerja","path":"objects/obj_meja_kerja/obj_meja_kerja.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.7702564,"scaleY":0.8494505,"x":864.0,"y":640.0,},
+        {"$GMRInstance":"v4","%Name":"inst_610B304A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_610B304A","objectId":{"name":"obj_lemari_3","path":"objects/obj_lemari_3/obj_lemari_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.3490909,"scaleY":1.2823529,"x":1408.0,"y":576.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":0.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_bg_puzzle_3_1","path":"sprites/spr_bg_puzzle_3_1/spr_bg_puzzle_3_1.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

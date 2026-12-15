@@ -72,12 +72,54 @@ if (cp != undefined && room == cp.target_room) {
     arc_save_checkpoint(x, y);
 }
 
+// ========================================
+// SAVE ARC PROGRESSION
+// ========================================
+
+
+// ========================================
+// SAVE ARC PROGRESSION
+// ========================================
+
 if (room == ARC_1) save_arc_progress(1);
-if (room == ARC_2) save_arc_progress(2);
-if (room == ARC_2) save_arc_progress(4);
+
+if (room == ARC_2) {
+
+    save_arc_progress(2);
+
+    // Unlock Nada after completing ARC 1
+
+    ini_open("save.ini");
+
+    ini_write_real(
+        "CharacterArtwork",
+        "nada",
+        1
+    );
+
+    ini_close();
+}
+
+if (room == ARC_3) save_arc_progress(3);
+if (room == ARC_4) save_arc_progress(4);
 if (room == ARC_5) save_arc_progress(5);
-// Simpan posisi awal asli Arc 5 (hanya sekali, saat pertama masuk)
-if (room == ARC_5 && !variable_global_exists("arc5_spawn_x")) {
-    global.arc5_spawn_x = x;
-    global.arc5_spawn_y = y;
+
+// ========================================
+// INITIAL ARC 5 SPAWN
+// ========================================
+
+if (room == ARC_5)
+{
+    if (!variable_global_exists("arc5_spawn_x"))
+    {
+        global.arc5_spawn_x = 0;
+        global.arc5_spawn_y = 0;
+    }
+
+    if (global.arc5_spawn_x == 0 &&
+        global.arc5_spawn_y == 0)
+    {
+        global.arc5_spawn_x = x;
+        global.arc5_spawn_y = y;
+    }
 }
