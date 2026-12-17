@@ -34,16 +34,14 @@ if (is_dead) {
 
             death_black_timer++;
 
-            if (death_black_timer >= death_black_hold) {
 
-                var target = arc_restore_checkpoint();
+			if (death_black_timer >= death_black_hold) {
 
-                if (target != noone) {
-                    room_goto(target);
-                } else {
-                    room_restart();
-                }
-            }
+			    arc_restart_to_gameplay(true);
+
+			    exit;
+			}
+
         }
     }
 }
@@ -66,8 +64,11 @@ if (is_dead) {
 	    else if (room == ARC_2_Tangga) {
 	        room_goto(ARC_3_Cutscene);   // ganti ke ARC_3_Cutscene kalau room-nya sudah dibuat
 	    }
-			else if (room == ARC_4_Tangga) {
-	        room_goto(Coming_Soon);   // GANTI dengan nama room cutscene Akibat
+		else if (room == ARC_3_Tangga) {
+	        room_goto(ARC_4_Cutscene);   // ganti ke ARC_3_Cutscene kalau room-nya sudah dibuat
+	    }
+		else if (room == ARC_4_Tangga) {
+			room_goto(ARC_5_Cutscene);   // GANTI dengan nama room cutscene Akibat
 	    }
 	}
 }
@@ -446,16 +447,33 @@ else {
         }
     }
 
-    // =====================================
-    // 4. MENU PAUSE
-    // =====================================
 
-    if (keyboard_check_pressed(vk_escape)) {
+	// =====================================
+	// 4. MENU PAUSE
+	// =====================================
 
-        if (!instance_exists(obj_pause_menu)) {
-            instance_create_layer(0, 0, layer, obj_pause_menu);
-        }
-    }
+	if (keyboard_check_pressed(vk_escape)) {
+
+	    var _can_pause =
+	        !global.pause_menu_active
+	        && !global.game_paused
+	        && !global.item_popup_active
+	        && !global.shake_lock
+	        && !is_dead
+	        && !instance_exists(obj_pause_menu);
+
+	    if (_can_pause) {
+
+	        instance_create_layer(
+	            0,
+	            0,
+	            layer,
+	            obj_pause_menu
+	        );
+
+	        exit;
+	    }
+	}
 	
 	
 }

@@ -3,7 +3,7 @@
 // =====================================
 if (gate_open) {
     draw_sprite_ext(
-        teralis_terbuka_2,
+        spr_teralis_terbuka_3,
         0,
         x + gate_offset_x,
         y + gate_offset_y,

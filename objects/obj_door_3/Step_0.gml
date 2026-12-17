@@ -14,12 +14,14 @@ if (
 
         // Hitung kedua syarat di awal, supaya selalu terdefinisi
         var _sealed = needs_linggis && !global.puzzle2_unsealed;
-        var _locked = needs_kunci && !global.has_kunci_puzzle3 && !DEV_MODE;
+        var _locked  = needs_kunci  && !global.has_kunci_puzzle3 && !DEV_MODE;
+		var _locked2 = needs_kunci2 && !global.has_kunci_pintu_2 && !DEV_MODE;
+		var _locked3 = needs_kunci3 && !global.has_kunci_pintu_3 && !DEV_MODE;
 
-        if (_locked) {
-            msg = "Pintu ini terkunci. Aku butuh kunci.";
-            msg_timer = room_speed * 2.5;
-        }
+		if (_locked || _locked2 || _locked3) {
+		    msg = "Pintu ini terkunci. Aku butuh kuncinya.";
+		    msg_timer = room_speed * 2.5;
+		}
         else if (_sealed) {
             if (global.has_linggis) {
                 global.puzzle2_unsealed = true;
@@ -41,8 +43,8 @@ if (
             global.return_y = obj_player.y;
             global.target_x = target_x;
             global.target_y = target_y;
-			
-			room_goto(target_room);
+
+            room_goto(target_room);
         }
     }
 }

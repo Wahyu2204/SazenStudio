@@ -44,7 +44,7 @@ function pz_item_ok(_t) {
 #macro PZ_Y0 0.10
 #macro PZ_YH 0.10
 
-#macro DEV_MODE true   // ubah ke false saat game dirilis
+#macro DEV_MODE false   // ubah ke false saat game dirilis
 
 // Posisi dan ukuran meja di layar. cy = titik tengah vertikal (0..1), zoom = 1 normal
 function pz_table(_cy, _zoom) {

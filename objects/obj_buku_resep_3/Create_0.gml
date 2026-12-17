@@ -1,0 +1,1 @@
+msg = ""; msg_timer = 0;

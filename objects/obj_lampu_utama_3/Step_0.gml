@@ -25,7 +25,7 @@ if (state == 1) {
             dark_target = dark_after;
             global.dark_target = dark_target;
             explode_wait = room_speed * 1;
-            // audio_play_sound(snd_lampu_meledak, 1, false);
+            audio_play_sound(snd_lampu_meledak, 1, false);
         } else {
             lamp_on = !lamp_on;
             flicker_timer = flicker_seq[flicker_i];

@@ -33,7 +33,7 @@ if (!closing) {
             msg = "Lampu meja menyala.";
             msg_timer = room_speed * 2;
             close_timer = room_speed * 1.8;      // lalu zoom out otomatis
-            // audio_play_sound(snd_lampu_nyala, 1, false);
+            audio_play_sound(snd_lampu_nyala, 1, false);
         }
     }
 

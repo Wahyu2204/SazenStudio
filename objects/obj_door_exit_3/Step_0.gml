@@ -1,7 +1,7 @@
 var _mx = mouse_x;
 var _my = mouse_y;
 
-if (mouse_check_button_pressed(mb_left) && !global.game_paused) {
+if (mouse_check_button_pressed(mb_left)) {
 
     // Pastikan tidak ada UI yang sedang terbuka
     if (!instance_exists(obj_puzzle_ui)
@@ -15,6 +15,11 @@ if (mouse_check_button_pressed(mb_left) && !global.game_paused) {
 
             global.target_x = global.return_x;
             global.target_y = global.return_y;
+			
+			// Setelah makanan diletakkan dan dialog selesai, suara dari dapur akan terdengar di lorong
+			if (room == ARC_3_Puzzle_2 && global.piring_diletakkan && global.dialog_makan_3_done && !global.makanan_habis) {
+			    global.suara_dapur_pending = true;
+			}
 
             room_goto(ARC_3);
         }

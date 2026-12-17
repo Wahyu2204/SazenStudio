@@ -1,3 +1,34 @@
+// ========================================
+// PARENT LIFECYCLE PROTECTION
+// ========================================
+
+if (room != settings_room)
+{
+    instance_destroy();
+    exit;
+}
+
+if (overlay)
+{
+    if (!instance_exists(settings_owner))
+    {
+        instance_destroy();
+        exit;
+    }
+}
+
+// ========================================
+// GUI RESOLUTION PROTECTION
+// ========================================
+
+if (display_get_gui_width() != gui_width ||
+    display_get_gui_height() != gui_height)
+{
+    display_set_gui_size(
+        gui_width,
+        gui_height
+    );
+}
 
 // ========================================
 // DELTA TIME
@@ -63,12 +94,18 @@ if (popup_closing)
         resize_wait == -1 &&
         center_wait == -1)
     {
-        if (instance_exists(obj_pause_menu))
+        if (instance_exists(settings_owner))
         {
-            obj_pause_menu.skip_input = 2;
+            if (variable_instance_exists(
+                settings_owner,
+                "skip_input"
+            ))
+            {
+                settings_owner.skip_input = 2;
+            }
         }
 
-		instance_destroy();
+        instance_destroy();
     }
 
     exit;

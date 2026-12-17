@@ -1,5 +1,5 @@
 // Buka video
-video_open("Cutscene_ARC_3.mp4");
+video_open("Cutscene_ARC_5.mp4");
 
 // Matikan loop
 video_enable_loop(false);

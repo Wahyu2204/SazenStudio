@@ -19,3 +19,4 @@ ind_ox = 25;     // geser tulisan kiri/kanan dari titik x pintu
 ind_oy = -200;   // geser tulisan atas/bawah dari titik y pintu
 
 needs_kunci2 = false;
+needs_kunci3 = false;

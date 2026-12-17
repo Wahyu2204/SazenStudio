@@ -446,7 +446,9 @@ memory_sprites = [
     spr_memory_07,
     spr_memory_08,
     spr_memory_09,
-    spr_memory_10
+    spr_memory_10,
+    spr_memory_11,
+    spr_memory_12
 ];
 
 memory_unlock_arc = [
@@ -454,9 +456,9 @@ memory_unlock_arc = [
     2, 2,
     3,
     4, 4,
-    5, 5
+    5, 5,
+    6, 6
 ];
-
 memory_count = array_length(memory_sprites);
 
 memory_unlocked = array_create(
@@ -491,13 +493,13 @@ ini_close();
 // MEMORY GRID LAYOUT
 // ========================================
 
-memory_columns = 5;
+memory_columns = 6;
 
 memory_rows = ceil(
     memory_count / memory_columns
 );
 
-memory_width = 300;
+memory_width = 260;
 memory_height = 220;
 
 memory_spacing_x = 30;

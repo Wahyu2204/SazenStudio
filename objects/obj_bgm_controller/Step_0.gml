@@ -55,12 +55,51 @@ else if (
 }
 
 // ========================================
+// ARC 3 BGM
+// ========================================
+
+else if (
+    room == ARC_3 ||
+    room == ARC_3_Puzzle_1 ||
+    room == ARC_3_Puzzle_2 ||
+    room == ARC_3_Puzzle_3 ||
+    room == ARC_3_Tangga
+)
+{
+    target_bgm = snd_game_arc_3;
+}
+
+// ========================================
+// ARC 4 BGM
+// ========================================
+
+else if (
+    room == ARC_4 ||
+    room == ARC_4_Tangga
+)
+{
+    target_bgm = snd_game_arc_4;
+}
+
+// ========================================
 // ARC 5 BGM
 // ========================================
 
 else if (room == ARC_5)
 {
     target_bgm = snd_game_arc_5;
+}
+
+// ========================================
+// ARC 6 NARRATIVE & ENDING AUDIO
+// ========================================
+
+else if (
+    room == ARC_6 ||
+    room == ARC_6_Ending
+)
+{
+    target_bgm = -1;
 }
 
 // ========================================

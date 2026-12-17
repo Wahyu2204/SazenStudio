@@ -36,6 +36,7 @@ if (fail_tp_timer > 0) {
 
     if (fail_tp_timer <= 0) {
         shake_x = 0;
+		audio_play_sound(snd_gate_sudah_teleport, 1, false);
         var _n = global.gate4_slot;
         while (_n == global.gate4_slot) _n = irandom(2);
         global.gate4_slot = _n;
@@ -66,6 +67,15 @@ if (_tp_on) {
         is_breaking = false;
         qte_lock = false;
         if (qte_active) qte_paused = true;
+		
+		// Sound saat gate berpindah
+		audio_play_sound(snd_gate_sudah_teleport, 1, false);
+
+		// Pindah ke slot lain
+		var _n = global.gate4_slot;
+		while (_n == global.gate4_slot) _n = irandom(2);
+		global.gate4_slot = _n;
+		x = slot_x[_n];
 
         // Pindah ke slot lain
         var _n = global.gate4_slot;
@@ -183,7 +193,7 @@ if (instance_exists(obj_player) && !global.game_paused) {
 					    if (fail_cd <= 0) {
 					        fail_cd = fail_cd_time;        // mulai cooldown 8 detik
 					        fail_tp_timer = fail_tp_delay; // getar dulu, lalu pindah
-					        // audio_play_sound(snd_logam_berderit, 1, false);   // pakai nama suara aslimu
+					        audio_play_sound(snd_gate_teleport, 1, false);
 					    }
 					    // Kalau cooldown masih aktif: hanya berhenti membobol, tanpa teleport
 					}

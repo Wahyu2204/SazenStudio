@@ -24,15 +24,41 @@ var key_skip =
     || keyboard_check_pressed(vk_enter)
     || keyboard_check_pressed(vk_escape);
 
-if (cutscene_timer >= skip_delay && key_skip) {
+// ========================================
+// ARC 5 TO ARC 6 TRANSITION
+// ========================================
+
+var _skip_requested =
+    cutscene_timer >= skip_delay && key_skip;
+
+var _video_completed =
+    cutscene_timer > room_speed &&
+    status == video_status_closed;
+
+if (_skip_requested || _video_completed) {
+
     video_close();
-	global.cutscene_arc5_end_done = true;
-	global.game_paused = false;
-	room_goto(Coming_Soon);
-}
-else if (cutscene_timer > room_speed && status == video_status_closed) {
-    video_close();
-	global.cutscene_arc5_end_done = true;
-	global.game_paused = false;
-	room_goto(Coming_Soon);
+
+    // Mark ARC 5 Cutscene Completed
+    global.cutscene_arc5_end_done = true;
+
+    // Reset Gameplay Locks
+    global.game_paused = false;
+    global.pause_menu_active = false;
+    global.item_popup_active = false;
+    global.shake_lock = false;
+    global.dialogue_active = false;
+
+    // Reset Previous Player Target
+    global.target_x = 0;
+    global.target_y = 0;
+    global.skip_cutscene = false;
+
+    show_debug_message(
+        "[ARC 5] Transitioning to ARC 6."
+    );
+
+    room_goto(ARC_6);
+
+    exit;
 }
